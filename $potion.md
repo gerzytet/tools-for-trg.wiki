@@ -1,4 +1,5 @@
 *Current version: 1.0*
+
 $potion is a utility for creating potion items
 The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAME if you don't want that)
 
@@ -24,18 +25,18 @@ The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAM
 
 ### Examples
 
-Create a lingering potion with no effects:
+Create a lingering potion with no effects: 
 `$potion:"lingering"`
 
-Create a potion with speed 2 for 30 seconds
+Create a potion with speed 2 for 30 seconds: 
 `$potion:"normal":"speed":2:30`
 
-Give the player a stack of black tipped arrows with wither 1 for 5 seconds and instant harming 2
+Give the player a stack of black tipped arrows with wither 1 for 5 seconds and instant harming 2: 
 ```
 arrow = $potion:"tipped":"wither":1:5:"harm":2:0.05:$color:"black"
 arrow.setAmount(64)
 #GIVE arrow
 ```
 
-Create a green splash potion of nausea 1 for 10 ticks
+Create a green splash potion of nausea 1 for 10 ticks:
 `$potion:"splash":"confusion":1:0.5:$color:"green"`
