@@ -23,7 +23,7 @@ The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAM
 
 **`duration`**: (positive number) The duration of the effect in seconds.  This number will be rounded to the nearest ticks at a rate of 20 ticks per second.  *If you are using the `heal` or `harm` effect types (instant healing / instant harming), set this value to 0.05 (1 tick)*.  Instant healing/harming applies its effect every tick, so a value of more than one tick will cause the effect to be applied multiple times.
 
-**`color`**: (Color) A color object.  see [$color]() for more details
+**`color`**: (Color) A color object.  see [$color](https://github.com/gerzytet/tools-for-trg/wiki/%24color) for more details
 
 ### Examples
 
