@@ -5,6 +5,10 @@ An attribute is a certain property of an entity, such as speed, knockback resist
 An item attribute modifier will apply a certain attribute when an item is in a certain equipment slot.
 For example, +1 armor toughness when worn in the helmet slot.
 
+**Avoid using this executor with tools and armor**
+Currently, the executor will clear pre-existing attributes such as attack damage and armor level on tools and armor.  You can add them back manually as modifiers of attributes such as `generic_attack_damage`.  This only applies to attributes that aren't modifiers.  Adding attribute modifiers to tools and armor that already have attribute modifiers will not clear any old ones.
+I'll release a new version if I find a way to fix it.
+
 ### Syntax
 `#ITEMATTRS item, "attribute", modifier, "slot", "attribute2", modifier2, "slot2", ......`
 
