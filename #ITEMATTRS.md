@@ -2,11 +2,11 @@ _Current Version: 1.0_
 
 #ITEMATTRS applies attribute modifiers to an item.
 An attribute is a certain property of an entity, such as speed, knockback resistance, and attack speed.
-An item attribute modifier will apply a certain attribute when an item is in a certain equipment slot.
+An item attribute modifier will change an attribute when an item is in a specific equipment slot.
 For example, +1 armor toughness when worn in the helmet slot.
 
 **Avoid using this executor with tools and armor**
-Currently, the executor will clear pre-existing attributes such as attack damage and armor level on tools and armor.  You can add them back manually as modifiers of attributes such as `generic_attack_damage`.  This only applies to attributes that aren't modifiers.  Adding attribute modifiers to tools and armor that already have attribute modifiers will not clear any old ones.
+Currently, the executor will clear pre-existing attributes such as attack damage and armor level on tools and armor.  You can add them back manually as modifiers of attributes such as `generic_attack_damage`.  However, Adding attribute modifiers to tools and armor that already have attribute modifiers will not clear any old ones.
 I'll release a new version if I find a way to fix it.
 
 ### Syntax
