@@ -28,8 +28,8 @@ The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAM
 Create a lingering potion with no effects: 
 `$potion:"lingering"`
 
-Create a potion with speed 2 for 30 seconds: 
-`$potion:"normal":"speed":2:30`
+Create a purple potion with speed 2 for 30 seconds: 
+`$potion:"normal":"speed":2:30:$color:"purple"`
 
 Give the player a stack of black tipped arrows with wither 1 for 5 seconds and instant harming 2: 
 ```
