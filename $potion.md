@@ -4,7 +4,9 @@ $potion is a utility for creating potion items
 The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAME if you don't want that)
 
 ### Syntax
-`$potion : type : "effect" : amplifier : duration : "effect2" : amplifier2 : duration2 : ... : color`
+`$potion : type : "effect" : amplifier : duration : "effect2" : amplifier2 : duration2 : ... : color(optional)`
+
+***
 
 **`type`**: (string) The type of potion you are creating.
 
