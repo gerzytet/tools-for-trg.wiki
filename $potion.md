@@ -6,7 +6,7 @@ The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAM
 ### Syntax
 `$potion : type : "effect" : amplifier : duration : "effect2" : amplifier2 : duration2 : ... : color`
 
-**`type`**:  A string representing the type of potion you are creating.
+**`type`**: (string) The type of potion you are creating.
 
 |     |                  |
 |-----|------------------|
@@ -15,13 +15,13 @@ The resulting potion will be an "Uncraftable potion" (rename it with #SETITEMNAM
 | `"lingering"` | lingering potion |
 | `"tipped"` | tipped arrow     |
 
-**`effect`**: A string representing the potion effect.  A list of availible potion effects can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
+**`effect`**: (string) The potion effect.  A list of availible potion effects can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
 
-**`amplifier`**: A whole number representing the strength of the effect. an amplifier of 2 means level II.
+**`amplifier`**: (positive whole number) The strength of the effect. an amplifier of 2 means level II.
 
-**`duration`**: A number representing the duration of the effect in seconds.  This number will be rounded to the nearest ticks at a rate of 20 ticks per second.  *If you are using the `heal` or `harm` effect types (instant healing / instant harming), set this value to 0.05 (1 tick)*.  Instant healing/harming applies its effect every tick, so a value of more than one tick will cause the effect to be applied multiple times.
+**`duration`**: (positive number) The duration of the effect in seconds.  This number will be rounded to the nearest ticks at a rate of 20 ticks per second.  *If you are using the `heal` or `harm` effect types (instant healing / instant harming), set this value to 0.05 (1 tick)*.  Instant healing/harming applies its effect every tick, so a value of more than one tick will cause the effect to be applied multiple times.
 
-**`color`**: A color object.  see [$color]() for more details
+**`color`**: (Color) A color object.  see [$color]() for more details
 
 ### Examples
 
