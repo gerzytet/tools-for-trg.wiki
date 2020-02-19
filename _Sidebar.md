@@ -5,5 +5,5 @@
 ## Executors
 * [#ITEMATTRS](https://github.com/gerzytet/tools-for-trg/wiki/%23ITEMATTRS)
 * [#ENCHANT](https://github.com/gerzytet/tools-for-trg/wiki/%23ENCHANT)
-### custom placeholder/executor tools
+### custom placeholder / executor tools
 * guide
