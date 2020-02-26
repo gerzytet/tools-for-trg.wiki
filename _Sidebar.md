@@ -6,4 +6,4 @@
 * [#ITEMATTRS](https://github.com/gerzytet/tools-for-trg/wiki/%23ITEMATTRS)
 * [#ENCHANT](https://github.com/gerzytet/tools-for-trg/wiki/%23ENCHANT)
 ### custom placeholder / executor tools
-* guide
+* [Writing custom executors and placeholders with named triggers](https://github.com/gerzytet/tools-for-trg/wiki/Writing-custom-executors-and-placeholders-with-named-triggers)
