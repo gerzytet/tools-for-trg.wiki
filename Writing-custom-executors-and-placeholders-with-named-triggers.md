@@ -15,6 +15,7 @@ ENDSYNC
 replace "myexecutor" and "myplaceholder" with the names of the named triggers you want to register.
 You can register multiple executors/placeholders by providing multiple strings:
 `#REGISTEREXECUTORS "myexecutor", "myotherexecutor"`
+
 5. `onStart` triggers only activate when the plugin first loads.  Use `/reload confirm` or `/restart` to register the executors and placeholders.
 
 ## Basic Usage
@@ -52,13 +53,14 @@ dothestuff.trg could be defined like this:
 #MESSAGE args[0] + args[1]
 ```
 
-## return values
+## Return values
 The return value of a placeholder is its result.
 ```
 name = $playername // return value could be "gerzytet"
 ```
 
 To create a return value for your placeholder, assign it to the variable `return`
+
 `isadmin.trg:`
 ```
 IF $isop || $haspermission:"owner"
@@ -72,5 +74,5 @@ IF $isadmin
   #MESSAGE "welcome back $playername"
 ENDIF
 ```
-Whatever value is in the return variable when the trigger stops becomes the return value of the placeholder.  If you don't set the return variable, the return value is null.
+Whatever is in the return variable when the trigger stops becomes the return value of the placeholder.  If you don't set the return variable, the return value is null.
 **Only set return values for placeholders**.  If you need a return value, always use a placeholder.
